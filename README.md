@@ -1,1 +1,1 @@
-# DevOps TA - calculator
+# DevOps Lab 03 - Python Calculator
