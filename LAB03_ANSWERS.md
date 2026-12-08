@@ -4,6 +4,8 @@
 ## Q0
 ```text
 (วางข้อความผลลัพธ์จากคำสั่ง git --version และ git config --list --global ที่รันใน Git Bash ของเครื่องตัวเอง)
+![alt text](image-1.png)
+
 Q1.1
 (อธิบายว่าหลังทำคำสั่ง patch ไฟล์ calc_restore.py มีค่า b เท่าไร และเกิดขึ้นได้อย่างไร)
 
@@ -40,3 +42,5 @@ Q5.1
 Q5.2
 (อธิบายความหมายของ Distributed VCS จากผลหลัง git clone และระบุว่าถ้า GitHub ล่ม ยังสามารถ git commit ได้หรือไม่)
 ![alt text](image.png)
+
+q6.1![alt text](image-2.png)
